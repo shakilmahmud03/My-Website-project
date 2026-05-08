@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium online ordering experience for Last Minute Print Stationery & Jersey."
+    />
+    <title>Last Minute Print Stationery & Jersey</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <div class="cursor"></div>
+
+      <header class="nav glass">
+        <a class="brand magnetic" href="#home" data-nav-route="home" aria-label="Last Minute Print home">
+          <img src="logo.jpeg" alt="" />
+          <span>Last Minute Print</span>
+        </a>
+        <nav>
+          <a href="#home" data-nav-route="home">Home</a>
+          <a href="#services" data-nav-route="services">Services</a>
+          <a href="#upload" data-nav-route="upload">Upload</a>
+          <a href="#lab" data-nav-route="lab">Lab</a>
+          <a href="#work" data-nav-route="work">Work</a>
+          <a href="#admin" data-nav-route="admin">Admin Panel</a>
+        </nav>
+        <button class="login-btn magnetic" id="userLoginOpen" type="button">User Login</button>
+        <button class="theme-toggle magnetic" id="themeToggle" type="button" aria-label="Switch day night mode">Night</button>
+        <a class="nav-cta magnetic" href="#upload" data-nav-route="upload">Order Now <span>&gt;</span></a>
+      </header>
+
+      <section class="hero route-page" id="home" data-page="home">
+        <div class="hero-copy">
+          <p class="eyebrow">24/7 urgent print studio near Varendra University</p>
+          <div class="brand-banner glass">
+            <div class="brand-banner-head">
+              <img src="logo.jpeg" alt="" />
+              <div>
+                <span>Last Minute Print</span>
+                <strong>Stationery & Jersey</strong>
+              </div>
+            </div>
+            <div class="animated-banner-grid">
+              <div class="banner-service active">Print: B&W + Color</div>
+              <div class="banner-service">Photocopy + Scan</div>
+              <div class="banner-service">ID Card + Laminating</div>
+              <div class="banner-service">Assignment / Project Print</div>
+            </div>
+            <div class="banner-meta">
+              <span>24/7 Service</span>
+              <span>Beside Varendra University</span>
+              <span>01777870814</span>
+              <span>রাতে ফাইল দিন, সকালে প্রিন্ট নিন</span>
+            </div>
+            <div class="banner-ticker" aria-label="Business highlights">
+              <div>
+                <span>Fast reliable service</span>
+                <span>Clean and high quality print</span>
+                <span>Student-friendly price</span>
+                <span>Friendly behavior</span>
+                <span>lastminutelps@gmail.com</span>
+                <span>Bkash / Nagad / Rocket: 01603050451</span>
+                <span>Fast reliable service</span>
+                <span>Clean and high quality print</span>
+                <span>Student-friendly price</span>
+                <span>Friendly behavior</span>
+                <span>lastminutelps@gmail.com</span>
+                <span>Bkash / Nagad / Rocket: 01603050451</span>
+              </div>
+            </div>
+          </div>
+          <h1>Design-ready jerseys and urgent print, delivered before the deadline.</h1>
+          <p class="hero-text">
+            Upload assignments, design a match-ready jersey, get instant bulk pricing, and confirm your order through WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary magnetic" href="#upload" data-nav-route="upload">Upload File</a>
+            <a class="button ghost magnetic" href="#lab" data-nav-route="lab">Customize Jersey</a>
+          </div>
+        </div>
+        <div class="hero-stage" aria-label="Animated product showcase">
+          <div class="orbit-ring"></div>
+          <div class="float-card hero-card main-card">
+            <img src="jersey-display.jpeg" alt="Jersey collection" />
+          </div>
+          <div class="float-card mini-card card-a">
+            <img src="stationery-print.jpeg" alt="Printed stationery" />
+          </div>
+          <div class="float-card mini-card card-b">
+            <img src="logo.jpeg" alt="Last Minute Print logo" />
+          </div>
+          <div class="status-pill glass">* AI pricing live</div>
+        </div>
+      </section>
+
+      <section class="section route-page" id="services" data-page="services">
+        <div class="section-title">
+          <p class="eyebrow">Service hub</p>
+          <h2>Two high-speed print lanes.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card glass magnetic">
+            <img src="jersey-duo.jpeg" alt="" />
+            <div class="service-overlay">
+              <h3>Jersey & Fabric Printing</h3>
+              <p>Fan jerseys, team kits, custom name-number printing, logo placement, and bulk club orders.</p>
+              <a class="start-order-btn" href="https://wa.me/8801777870814">Start order -&gt;</a>
+            </div>
+          </article>
+          <article class="service-card glass magnetic">
+            <img src="stationery-social.jpeg" alt="" />
+            <div class="service-overlay">
+              <h3>Stationery & Paper Printing</h3>
+              <p>Assignments, project print, photocopy, scan, laminating, ID card, and urgent campus delivery.</p>
+              <a class="start-order-btn" href="https://wa.me/8801777870814">Start order -&gt;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section upload-layout route-page" id="upload" data-page="upload">
+        <div class="section-title">
+          <p class="eyebrow">Upload & print zone</p>
+          <h2>Drop your file. Pick settings. See the price.</h2>
+        </div>
+        <div class="drop-zone glass magnetic" id="dropZone">
+          <input id="file-upload" type="file" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg" />
+          <label for="file-upload">
+            <strong>Upload PDF, DOCX, or images</strong>
+            <span>Drag files here or tap to browse</span>
+          </label>
+          <div class="file-list" id="fileList">
+            <p>No files selected yet.</p>
+          </div>
+        </div>
+        <div class="pricing-panel glass">
+          <div class="customer-form">
+            <label class="field">
+              <span>Customer name</span>
+              <input id="customerName" placeholder="Customer name" />
+            </label>
+            <label class="field">
+              <span>Phone number</span>
+              <input id="customerPhone" placeholder="01XXXXXXXXX" />
+            </label>
+          </div>
+          <div class="field-grid">
+            <label class="field">
+              <span>Category</span>
+              <select id="category">
+                <option value="jersey">Jersey printing</option>
+                <option value="paper">Paper printing</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Print mode</span>
+              <select id="color">
+                <option>Color</option>
+                <option>Black & White</option>
+              </select>
+            </label>
+            <label class="field">
+              <span id="materialLabel">Fabric type</span>
+              <select id="material">
+                <option>Dry-fit jersey</option>
+                <option>Premium mesh</option>
+                <option>Sublimation fabric</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Quantity</span>
+              <input id="quantity" type="number" min="1" value="1" />
+            </label>
+          </div>
+          <div class="estimate">
+            <span>Estimated total</span>
+            <strong id="estimate">BDT 450</strong>
+            <small>Bulk discount applies automatically from 8+ items.</small>
+          </div>
+          <div class="payment-method glass-lite">
+            <span>Payment method</span>
+            <div class="payment-options">
+              <label>
+                <input type="radio" name="paymentMethod" value="Bkash" checked />
+                <strong>Bkash</strong>
+              </label>
+              <label>
+                <input type="radio" name="paymentMethod" value="Nagad" />
+                <strong>Nagad</strong>
+              </label>
+              <label>
+                <input type="radio" name="paymentMethod" value="Rocket" />
+                <strong>Rocket</strong>
+              </label>
+              <label>
+                <input type="radio" name="paymentMethod" value="Cash" />
+                <strong>Cash</strong>
+              </label>
+            </div>
+            <p>Digital payment number: <strong>01603050451</strong>. Cash is accepted at pickup.</p>
+          </div>
+          <button class="button primary full magnetic" id="saveOrder">Submit Order</button>
+          <p class="submit-note" id="submitNote">After submit, your order and uploaded files will be sent to the print team.</p>
+        </div>
+      </section>
+
+      <section class="section lab-layout route-page" id="lab" data-page="lab">
+        <div class="section-title">
+          <p class="eyebrow">Customization lab</p>
+          <h2>Design a jersey in seconds.</h2>
+        </div>
+        <div class="jersey-preview glass">
+          <div class="spin-shell">
+            <div class="jersey front" id="jersey">
+              <div class="jersey-neck"></div>
+              <div class="jersey-logo" id="jerseyLogo">LMP</div>
+              <div class="jersey-name" id="jerseyName">LAST MINUTE</div>
+              <div class="jersey-number" id="jerseyNumber">10</div>
+            </div>
+          </div>
+          <button class="view-toggle magnetic" id="viewToggle">Back view</button>
+        </div>
+        <div class="lab-controls glass">
+          <label class="field">
+            <span>Player name</span>
+            <input id="nameInput" value="RAFI" maxlength="12" />
+          </label>
+          <label class="field">
+            <span>Number</span>
+            <input id="numberInput" value="10" maxlength="2" />
+          </label>
+          <label class="field">
+            <span>Logo text</span>
+            <input id="logoInput" value="LMP" maxlength="4" />
+          </label>
+          <div class="swatches" aria-label="Jersey color choices">
+            <button class="swatch magnetic" style="background:#0ab3ff" data-color="#0ab3ff" aria-label="Set blue jersey"></button>
+            <button class="swatch magnetic" style="background:#ff315c" data-color="#ff315c" aria-label="Set red jersey"></button>
+            <button class="swatch magnetic" style="background:#f9d423" data-color="#f9d423" aria-label="Set yellow jersey"></button>
+            <button class="swatch magnetic" style="background:#42f58d" data-color="#42f58d" aria-label="Set green jersey"></button>
+            <button class="swatch magnetic" style="background:#f5f7ff" data-color="#f5f7ff" aria-label="Set white jersey"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section route-page" id="work" data-page="work">
+        <div class="section-title">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Real prints, real campus momentum.</h2>
+        </div>
+        <div class="portfolio-grid">
+          <figure class="work-card glass"><img src="jersey-display.jpeg" alt="Team jersey wall" loading="lazy" /><figcaption>Team jersey wall</figcaption></figure>
+          <figure class="work-card glass"><img src="jersey-argentina.jpeg" alt="Argentina jersey print" loading="lazy" /><figcaption>Argentina jersey print</figcaption></figure>
+          <figure class="work-card glass"><img src="jersey-duo.jpeg" alt="Custom football kits" loading="lazy" /><figcaption>Custom football kits</figcaption></figure>
+          <figure class="work-card glass"><img src="jersey-brazil.jpeg" alt="Brazil fan jersey" loading="lazy" /><figcaption>Brazil fan jersey</figcaption></figure>
+          <figure class="work-card glass"><img src="jersey-yellow.jpeg" alt="Premium jersey finish" loading="lazy" /><figcaption>Premium jersey finish</figcaption></figure>
+          <figure class="work-card glass"><img src="stationery-print.jpeg" alt="Campus print delivery" loading="lazy" /><figcaption>Campus print delivery</figcaption></figure>
+        </div>
+        <div class="client-marquee glass">
+          <div>
+            <span>Varendra</span><span>Student Clubs</span><span>Match Day</span><span>Assignments</span><span>ID Cards</span><span>Team Kits</span>
+            <span>Varendra</span><span>Student Clubs</span><span>Match Day</span><span>Assignments</span><span>ID Cards</span><span>Team Kits</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section trust-grid route-page" data-page="home">
+        <article class="trust-card glass">
+          <h3>Fast Delivery</h3>
+          <p>Urgent jobs handled with clear pickup and delivery timing.</p>
+        </article>
+        <article class="trust-card glass">
+          <h3>High Quality Print</h3>
+          <p>Sharp colors, clean paper output, and jersey-ready finishing.</p>
+        </article>
+        <article class="trust-card glass">
+          <h3>No Minimum Order</h3>
+          <p>One assignment page or a full team kit, both are welcome.</p>
+        </article>
+      </section>
+
+      <section class="section printer-section route-page" data-page="home">
+        <div class="section-title">
+          <p class="eyebrow">Live print motion</p>
+          <h2>Your file goes in. Fresh print comes out.</h2>
+        </div>
+        <div class="printer-demo glass">
+          <div class="printer-machine">
+            <div class="printer-light"></div>
+            <div class="paper-input">
+              <span>PDF</span>
+              <span>DOCX</span>
+              <span>JPG</span>
+            </div>
+            <div class="printer-body">
+              <div class="printer-screen">PRINTING</div>
+              <div class="printer-slot"></div>
+            </div>
+            <div class="printed-paper">
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+          </div>
+          <div class="printer-copy">
+            <h3>Ongoing printer workflow</h3>
+            <p>Upload your assignment, note, jersey logo, or project file. We receive it, prepare it, print it, and keep your order ready with fast confirmation.</p>
+            <a class="button primary magnetic" href="#upload" data-nav-route="upload">Start Printing</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section admin-panel route-page" id="admin" data-page="admin">
+        <div class="section-title">
+          <p class="eyebrow">Admin panel</p>
+          <h2>Customer orders at a glance.</h2>
+        </div>
+        <div class="admin-lock glass" id="adminLock">
+          <h3>Admin login required</h3>
+          <p>This private area is only for Last Minute Print admin.</p>
+          <button class="button primary magnetic" id="adminLoginOpen">Admin Login</button>
+        </div>
+        <div class="admin-shell glass" id="adminShell" hidden>
+          <div class="admin-toolbar">
+            <div>
+              <strong id="orderCount">0 orders</strong>
+              <span id="adminUserLabel">Saved in this browser for quick follow-up.</span>
+            </div>
+            <div class="admin-actions">
+              <button id="adminLogout">Logout</button>
+              <button id="exportOrders">Export CSV</button>
+              <button id="clearOrders">Clear</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Customer</th>
+                  <th>Phone</th>
+                  <th>Category</th>
+                  <th>Qty</th>
+                  <th>Total</th>
+                  <th>Payment</th>
+                  <th>Files</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTable">
+                <tr>
+                  <td colspan="8">No customer data yet. Save an order from the Upload & Print Zone.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section admin-panel route-page" id="admin-login" data-page="admin-login">
+        <div class="admin-lock glass">
+          <p class="eyebrow">Private access</p>
+          <h3>Admin Login</h3>
+          <p>Only the business admin can unlock uploaded files and customer order data.</p>
+          <button class="button primary magnetic" id="privateAdminLogin" type="button">Open Admin Login</button>
+        </div>
+      </section>
+
+      <footer class="footer glass">
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="" />
+          <h2>Last Minute Print Stationery & Jersey</h2>
+          <p>24/7 service. রাতে ফাইল দিন, সকালে প্রিন্ট নিন.</p>
+          <a href="https://maps.app.goo.gl/mPgLWdSFc5HmQhVY8?g_st=ac">Location: Varendra University area</a>
+        </div>
+        <div class="footer-column">
+          <h3>About</h3>
+          <a href="#services" data-nav-route="services">Printing services</a>
+          <a href="#upload" data-nav-route="upload">Upload file</a>
+          <a href="#work" data-nav-route="work">Portfolio</a>
+        </div>
+        <div class="footer-column">
+          <h3>Customer Service</h3>
+          <a href="https://wa.me/8801777870814">WhatsApp support</a>
+          <a href="tel:01777870814">Call now</a>
+          <a href="mailto:lastminutelps@gmail.com">Email support</a>
+        </div>
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <span>Phone: 01777870814</span>
+          <span>Email: lastminutelps@gmail.com</span>
+          <span>Payment: 01603050451</span>
+        </div>
+        <div class="footer-column">
+          <h3>Social</h3>
+          <a href="https://www.facebook.com/profile.php?id=61564783720015">Facebook</a>
+          <a href="https://wa.me/8801777870814">WhatsApp</a>
+          <div class="payment-icons">
+            <span>Bkash</span>
+            <span>Nagad</span>
+            <span>Rocket</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Copyright © Last Minute Print Stationery & Jersey</span>
+        </div>
+      </footer>
+
+      <div class="floating-contact">
+        <a class="contact-button facebook" href="https://www.facebook.com/profile.php?id=61564783720015" aria-label="Facebook">FB</a>
+        <a class="contact-button whatsapp" href="https://wa.me/8801777870814" aria-label="WhatsApp">WA</a>
+        <button class="contact-button" id="chatToggle" aria-label="Open chatbot">AI</button>
+        <a class="contact-button" href="tel:01777870814" aria-label="Call">Call</a>
+      </div>
+
+      <aside class="chatbot glass" id="chatbot" hidden>
+        <header><span>AI print assistant</span></header>
+        <div class="chat-stream" id="chatStream">
+          <p class="bot">Hi! I can estimate jersey, photocopy, assignment, and urgent print pricing.</p>
+        </div>
+        <div class="chat-input">
+          <input id="chatText" placeholder="Ask price or delivery..." />
+          <button id="chatSend">Send</button>
+        </div>
+      </aside>
+
+      <div class="auth-modal" id="authModal" hidden>
+        <div class="auth-card glass">
+          <button class="auth-close" id="authClose" type="button" aria-label="Close login">Close</button>
+          <div class="section-title">
+            <p class="eyebrow">Private access</p>
+            <h2 id="authTitle">Admin Login</h2>
+          </div>
+          <label class="field">
+            <span>Admin name</span>
+            <input id="authName" placeholder="Your name" />
+          </label>
+          <label class="field">
+            <span>Phone</span>
+            <input id="authPhone" placeholder="01777870814" />
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input id="authPassword" type="password" placeholder="Password" />
+          </label>
+          <button class="button primary full magnetic" id="authSubmit" type="button">Login</button>
+          <p class="submit-note" id="authMessage">Enter the admin phone and password to unlock uploaded files.</p>
+        </div>
+      </div>
+
+      <div class="auth-modal" id="userAuthModal" hidden>
+        <div class="auth-card glass">
+          <button class="auth-close" id="userAuthClose" type="button" aria-label="Close user login">Close</button>
+          <div class="section-title">
+            <p class="eyebrow">Customer access</p>
+            <h2 id="userAuthTitle">User Login</h2>
+          </div>
+          <div class="auth-tabs">
+            <button class="active" id="userLoginTab" type="button">Login</button>
+            <button id="userSignupTab" type="button">Sign Up</button>
+          </div>
+          <label class="field" id="userNameField">
+            <span>Name</span>
+            <input id="userAuthName" placeholder="Your name" />
+          </label>
+          <label class="field">
+            <span>Phone</span>
+            <input id="userAuthPhone" placeholder="01XXXXXXXXX" />
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input id="userAuthPassword" type="password" placeholder="Password" />
+          </label>
+          <button class="button primary full magnetic" id="userAuthSubmit" type="button">Login</button>
+          <p class="submit-note" id="userAuthMessage">New customer? Create an account first.</p>
+        </div>
+      </div>
+    </main>
+    <script src="src/site.js"></script>
+  </body>
+</html>
